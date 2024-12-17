@@ -1,6 +1,6 @@
 Welcome to the Regulation-pompe-a-vide-light wiki!
 
-# Introduction
+# Introduction EN
 
 This assembly is intended to regulate the vacuum for the manufacture of composite parts for modeling.
 The regulator is installed between the power outlet and your vacuum pump
@@ -10,7 +10,7 @@ The regulator is installed between the power outlet and your vacuum pump
 **This assembly includes 220V connections. Take all safety measures to avoid any electrical shock that could cause irreversible bodily harm or even death.**|
 **Never work on your assembly while it is live.**|
 
-# Introduction
+# Introduction FR
 
 Ce montage est destiner a réguler le vide pour la fabrication de pice en composite pour le modélisme.
 Le régulateur s'intalle entre la prise de courant et votre pompe a vide
