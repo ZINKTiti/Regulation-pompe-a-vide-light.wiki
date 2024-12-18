@@ -19,3 +19,5 @@ Le régulateur s'installe entre la prise de courant et votre pompe a vide
 :--:|
 **Ce montage comporte des connections en 220V. Prenez toutes les mesures de sécurité afin d'éviter tous choque éléctrique pouvant entrainer des domages corporels ireversible voir entrainer la mort**|
 **Ne jamais intervenir sur votre montage sous tension**|
+
+[Toute les explication ce trouve ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/Introduction)
