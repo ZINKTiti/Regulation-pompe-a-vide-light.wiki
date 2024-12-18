@@ -1,4 +1,4 @@
-# PCB V2
+# PCB V1
 
 Vous trouverez dans ce chapitre toute les informations pour la fabrication du PCB.
 
