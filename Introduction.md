@@ -14,4 +14,9 @@ L'ensemble du montage est mis dans un boiter en bois dont vous trouverez les pla
 
 Vous trouverez [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/List-de-Materiel) l'ensemble de la liste de matériel a commander
 
+# Programmation de Arduino
+
+Afin d'utiliser le montage il vous faut maintenant charger le programme dans votre Arduino
+Vous trouverez [ICI](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/Chargement-du-programme) les étapes à suivre
+
  
