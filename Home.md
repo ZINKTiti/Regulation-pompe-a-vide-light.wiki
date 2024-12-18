@@ -12,8 +12,8 @@ The regulator is installed between the power outlet and your vacuum pump
 
 # Introduction FR
 
-Ce montage est destiner a réguler le vide pour la fabrication de pice en composite pour le modélisme.
-Le régulateur s'intalle entre la prise de courant et votre pompe a vide
+Ce montage est destiner a réguler le vide pour la fabrication de pièces en composite pour le modélisme.
+Le régulateur s'installe entre la prise de courant et votre pompe a vide
 
 :warning: ATTENTION :warning: |
 :--:|
