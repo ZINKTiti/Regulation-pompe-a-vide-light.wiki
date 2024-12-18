@@ -16,7 +16,8 @@ Vous trouverez [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/w
 
 # Programmation de Arduino
 
-Afin d'utiliser le montage il vous faut maintenant charger le programme dans votre Arduino
+Afin d'utiliser le montage il vous faut maintenant charger le programme dans votre Arduino.
+
 Vous trouverez [ICI](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/Chargement-du-programme) les étapes à suivre
 
  
