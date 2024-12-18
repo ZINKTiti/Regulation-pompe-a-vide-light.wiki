@@ -10,4 +10,8 @@ Il repose sur quelque composant principaux
 
 L'ensemble du montage est mis dans un boiter en bois dont vous trouverez les plans et le ficher de découpe pour un laser ou une CNC
 
+# Liste de materiel
 
+Vous trouverez [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/List-de-Materiel) l'ensemble de la liste de matériel a commander
+
+ 
