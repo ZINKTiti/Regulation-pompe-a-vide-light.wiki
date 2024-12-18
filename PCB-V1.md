@@ -3,9 +3,10 @@
 Vous trouverez dans ce chapitre toute les informations pour la fabrication du PCB.
 
 Entre la V0 et la V1 les amélioration suivante on été faite : 
-* Dégagement de la piste SCL qui viens toucher la masse du connecteur USB de l'arduino
+* Dégagement de la piste SCL qui viens toucher la masse du connecteur USB de l'Arduino
 * Ajout de fusible de protection de primaire et du secondaire
 * déplacement de borne DT et CLK du rotacteur sur les pin 3 et 2
+* Elargissement des contact pour faciliter l'assemblage
 
 ![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/10%20Electronique/V1/20%20Image/PompeVideRegulationLight_V1_circuit%20imprim%C3%A9.jpg)
 
