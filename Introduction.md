@@ -28,4 +28,12 @@ Afin d'utiliser le montage il vous faut maintenant charger le programme dans vot
 
 Vous trouverez [ICI](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/Chargement-du-programme) les étapes à suivre
 
- 
+# Montage du boitier
+
+TODO
+
+# Câblage
+
+TODO
+
+# Guide d'utilisation
