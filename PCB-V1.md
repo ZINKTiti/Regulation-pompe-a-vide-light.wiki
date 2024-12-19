@@ -10,6 +10,10 @@ Entre la V0 et la V1 les amélioration suivante on été faite :
 
 ![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/10%20Electronique/V1/20%20Image/PompeVideRegulationLight_V1_circuit%20imprim%C3%A9.jpg)
 
+# le Schéma éléctronique
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/10%20Electronique/V1/20%20Image/PompeVideRegulationLight_V1_sch%C3%A9ma.jpg)
+ 
 # Fabrication du PCB
 
 Vous avez diffèrent choix pour la fabrication du PCB
