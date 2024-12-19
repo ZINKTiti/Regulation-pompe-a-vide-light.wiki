@@ -14,6 +14,14 @@ L'ensemble du montage est mis dans un boiter en bois dont vous trouverez les pla
 
 Vous trouverez [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/List-de-Materiel) l'ensemble de la liste de matériel a commander
 
+# Fabrication du PCB
+
+Il existe deux versions de PCB 
+* La [V0](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/PCB-V0) qui fut ma version d'essais
+* La [V1](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/PCB-V1) qui est une version plus abouti mais je n'ai pas encore fait fabriqué
+
+Je vous conseil tous de même de fabriquer la version 1 du PCB que vous trouverez [ICI](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/PCB-V1)
+
 # Programmation de Arduino
 
 Afin d'utiliser le montage il vous faut maintenant charger le programme dans votre Arduino.
