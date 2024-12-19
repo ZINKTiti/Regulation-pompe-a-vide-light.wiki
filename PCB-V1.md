@@ -17,4 +17,4 @@ Vous avez diffèrent choix pour la fabrication du PCB
 ## Commande sur internet 
 
 Le commander sur internet est le plus facile et le plus rapide. Il existe un grand nombre de fournisseur capable de vous le fabriqué.
-Vous trouverez toues les information pour la fabrication [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/tree/main/10%20Electronique/V1/10%20Production)
+Vous trouverez toutes les information pour la fabrication [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/tree/main/10%20Electronique/V1/10%20Production)
