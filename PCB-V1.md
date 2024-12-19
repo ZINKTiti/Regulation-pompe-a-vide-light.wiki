@@ -72,4 +72,9 @@ C'est une option que je choisi surtout pour mes prototypes mais pour cela il fau
 
 8. vous pouvez venir clipser vos fusible dans les support
 
+# Chargement de Arduino
+
+[vous pouvez passer au chargement de l'Arduino](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/wiki/Chargement-du-programme)
+
+
 
