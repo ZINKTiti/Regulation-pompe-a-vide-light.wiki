@@ -32,4 +32,16 @@ Vous trouverez toutes les information pour la fabrication [ici](https://github.c
 
 C'est une option que je choisi surtout pour mes prototypes mais pour cela il faut être bien équiper avec une bonne CNC. moi j'utilise [FlatCAM](http://flatcam.org/) un super petit Open Source pour ce genre de job.
 
+# Montage
+
+1. Je commence par monter tous les passage dessus/dessous
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_passage.jpg)
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_passage1.jpg)
+
+2. Je monte le MPX5100DP. Attention de bien souder dessus et dessous pour la Pin en rouge ci dessous
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_MPX.jpg)
+
 
