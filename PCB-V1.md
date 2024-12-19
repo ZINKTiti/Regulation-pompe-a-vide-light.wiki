@@ -69,3 +69,7 @@ C'est une option que je choisi surtout pour mes prototypes mais pour cela il fau
 7. Je fini par venir mettre le l'étain sur les piste 220V en rouge ci dessous
 
 ![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_Piste.jpg)
+
+8. vous pouvez venir clipser vos fusible dans les support
+
+
