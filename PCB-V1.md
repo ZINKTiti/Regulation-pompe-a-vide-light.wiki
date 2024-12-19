@@ -44,4 +44,28 @@ C'est une option que je choisi surtout pour mes prototypes mais pour cela il fau
 
 ![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_MPX.jpg)
 
+3. Je monte le HLK-5M05
 
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_HLK-5M05.jpg)
+
+4. Je monte les deux porte fusible
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_F1.jpg)
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_F2.jpg)
+
+5. Je monte les connections pour Arduino
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_connecteur%20Arduino.jpg)
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_connecteur%20Arduino1.jpg)
+
+6. Je monte les PCB Bornier à Vis
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_Bornier.jpg)
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_Bornier1.jpg)
+
+7. Je fini par venir mettre le l'étain sur les piste 220V en rouge ci dessous
+
+![](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PCB_Piste.jpg)
