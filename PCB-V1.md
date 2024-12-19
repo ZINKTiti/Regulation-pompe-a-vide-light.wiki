@@ -22,3 +22,14 @@ Vous avez diffèrent choix pour la fabrication du PCB
 
 Le commander sur internet est le plus facile et le plus rapide. Il existe un grand nombre de fournisseur capable de vous le fabriqué.
 Vous trouverez toutes les information pour la fabrication [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/tree/main/10%20Electronique/V1/10%20Production)
+
+## La fabrication chimique
+
+Si vous maitriser cet art et vous êtes un parfait petit chimiste a vous de jouer
+Vous trouverez toutes les information pour la fabrication [ici](https://github.com/ZINKTiti/Regulation-pompe-a-vide-light/tree/main/10%20Electronique/V1/10%20Production)
+
+## La fabrication a l'anglaise
+
+C'est une option que je choisi surtout pour mes prototypes mais pour cela il faut être bien équiper avec une bonne CNC. moi j'utilise [FlatCAM](http://flatcam.org/) un super petit Open Source pour ce genre de job.
+
+
