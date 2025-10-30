@@ -2,7 +2,7 @@
 
 Pour charger la dernière version de IDE arduino vous pouvez vous rendre sur la page WEB [ICI](https://www.arduino.cc/en/software)
 
-![](./ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PAge%20principale%20IDE%20Arduino.jpg)
+![](/ZINKTiti/Regulation-pompe-a-vide-light/blob/main/25%20Document/PAge%20principale%20IDE%20Arduino.jpg)
 
 # Installation de librairies
 
